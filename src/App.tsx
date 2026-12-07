@@ -160,11 +160,23 @@ function App() {
                 ) : selectedService !== null && service ? (
           /* INDIVIDUAL SERVICE DETAILS PAGE (Matches About Section Layout) */
           <>
-            <section className="hero-banner">
-              <span className="hero-tag">{service.title}</span>
-              <h1 className="hero-title">{service.title}</h1>
-              <p className="hero-subtitle">{service.description}</p>
-            </section>
+        <section className={`hero-banner ${service.image ? 'hero-banner--has-image' : ''}`}>
+  {service.image ? (
+    <img
+      src={service.image}
+      alt={service.title}
+      className="hero-service-img"
+    />
+  ) : (
+    <>
+      <span className="hero-tag">{service.title}</span>
+      <h1 className="hero-title">{service.title}</h1>
+      <p className="hero-subtitle">{service.description}</p>
+    </>
+  )}
+</section>
+
+
 
             <section className="about-section">
               <div className="about-heading">
@@ -250,19 +262,28 @@ function App() {
   >
 
                   {services.map((item) => (
-                    <div key={item.id} className="service-card">
-                      <div className="service-thumb" />
-                      <div className="service-info">
-                        <h3>{item.title}</h3>
-                        <a
-                          href={`#service-${item.id}`}
-                          onClick={(e) => handleReadMore(e, item.id)}
-                        >
-                          Read More &gt;
-                        </a>
-                      </div>
-                    </div>
-                  ))}
+  <div key={item.id} className="service-card">
+    <div className="service-thumb">
+      {item.image && (
+        <img
+          src={item.image}
+          alt={item.title}
+          className="service-thumb-img"
+        />
+      )}
+    </div>
+    <div className="service-info">
+      <h3>{item.title}</h3>
+      <a
+        href={`#service-${item.id}`}
+        onClick={(e) => handleReadMore(e, item.id)}
+      >
+        Read More &gt;
+      </a>
+    </div>
+  </div>
+))}
+
                 </div>
               </div>
             </section>
