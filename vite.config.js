@@ -7,5 +7,9 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  plugins: [react()],
+   plugins: [react()],
+  base: '/<sprintted>/', // Replace <repo-name> with your exact GitHub repository name
+  build: {
+    outDir: 'docs',
+  },
 })
