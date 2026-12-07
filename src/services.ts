@@ -21,7 +21,7 @@ export const services: Service[] = [
   {
     id: 2,
     title: "B/W prints for Residential",
-    image: "/src/assets/Service 2_B&W.jpg",
+    image: "./assets/Service 2_B&W.jpg",
     description: "Black and white printing services.",
     content: [
       "We provide professional black-and-white printing solutions for businesses, corporate companies, and walk-ins. From everyday office documents to large-volume printing requirements, we ensure clear print quality, accuracy, and consistent results.",
@@ -31,7 +31,7 @@ export const services: Service[] = [
   {
     id: 3,
     title: "Document Scanning and Digitisation",
-    image: "/src/assets/Service 3_Document scanning and digitisationService.jpg",
+    image: "./assets/Service 3_Document scanning and digitisationService.jpg",
     description: "Document scanning and digitisation services.",
     content: [
       "We provide reliable document scanning and digitisation services to convert physical documents into digital formats. From office records and business files to large volumes of paperwork, we ensure clear scanning, accurate conversion, and easy access to digital documents.",
@@ -41,7 +41,7 @@ export const services: Service[] = [
   {
     id: 4,
     title: "Document shredding",
-    image: "/src/assets/Service 4_Document Shredding.jpg",
+    image: "./assets/Service 4_Document Shredding.jpg",
     description: "Secure document shredding services.",
     content: [
       "We provide secure document shredding services to help businesses protect sensitive information. Our shredding solutions ensure that confidential documents are destroyed beyond recovery, safeguarding your data and ensuring compliance with privacy regulations.",
@@ -60,7 +60,7 @@ export const services: Service[] = [
   {
     id: 6,
     title: "Scanning and OCR conversion",
-    image: "/src/assets/6_Scanning and OCR conversion.jpg",
+    image: "./assets/6_Scanning and OCR conversion.jpg",
     description: "Scanning and OCR conversion services.",
     content: [
       "We provide comprehensive scanning and OCR (Optical Character Recognition) conversion services to help businesses digitize their documents and improve accessibility. Our solutions ensure accurate text recognition and seamless integration with existing digital workflows.",
@@ -80,7 +80,7 @@ export const services: Service[] = [
   {
     id: 8,
     title: "Photocopy",
-    image: "/src/assets/Service 8_Photocopy.jpg",
+    image: "./assets/Service 8_Photocopy.jpg",
     description: "Reliable photocopy services.",
     content: [
       "We provide high-quality photocopying services for individuals, businesses, and institutions. From single-page copies to bulk document duplication, we ensure clear, accurate, and consistent results.",
