@@ -28,8 +28,9 @@ pipeline {
                         git config user.name "Jenkins CI"
                         git checkout -B deploy
                         git add -A
+                        git add -f docs/
                         git commit -m "Automated React build #${BUILD_NUMBER}" || true
-                        git push https://${GIT_USER}:${GIT_PASS}@https://github.com deploy --force
+                        git push https://${GIT_USER}:${GIT_PASS}@github.com/configuration-git/sprintted.git deploy --force
                     '''
                 }
             }
