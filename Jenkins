@@ -4,18 +4,22 @@ pipeline {
     tools {
         nodejs 'NodeJS-20'
     }
+
     stages {
         stage('Checkout') {
             steps {
                 checkout scm
             }
         }
+
         stage('Install & Build') {
             steps {
+                sh 'rm -rf docs dist'
                 sh 'npm install'
                 sh 'npm run build'
             }
         }
+
         stage('Push Build to GitHub') {
             steps {
                 withCredentials([usernamePassword(credentialsId: 'github-token', usernameVariable: 'GIT_USER', passwordVariable: 'GIT_PASS')]) {
@@ -23,9 +27,9 @@ pipeline {
                         git config user.email "jenkins@local.com"
                         git config user.name "Jenkins CI"
                         git checkout -B deploy
-                        git add -f docs/
+                        git add -A
                         git commit -m "Automated React build #${BUILD_NUMBER}" || true
-                        git push https://${GIT_USER}:${GIT_PASS}@github.com/configuration-git/sprintted.git deploy --force
+                        git push https://${GIT_USER}:${GIT_PASS}@https://github.com deploy --force
                     '''
                 }
             }
