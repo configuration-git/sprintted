@@ -57,7 +57,6 @@ function App() {
 
   return (
     <div className="page-wrapper">
-      {/* Top Header */}
       <header className="navbar">
         <a
           href="#home"
