@@ -21,7 +21,6 @@ function App() {
       const count =
         window.innerWidth <= 500 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
       setVisibleCount(count);
-      // setSlideIndex((prev) => Math.min(prev, Math.max(0, services.length - count)));
       setSlideIndex((prev) => Math.min(prev, Math.max(0, carouselServices.length - count)));
 
     };
@@ -30,15 +29,11 @@ function App() {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-
-  // Return to Home Page
   const handleHome = () => {
     setShowServices(false);
     setSelectedService(null);
     setSlideIndex(0);
   };
-
-  // Open Services Page
   const handleServices = () => {
     setShowServices(true);
     setSelectedService(null);
