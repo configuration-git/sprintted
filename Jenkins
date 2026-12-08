@@ -4,21 +4,18 @@ pipeline {
     tools {
         nodejs 'NodeJS-20'
     }
-
     stages {
         stage('Checkout') {
             steps {
                 checkout scm
             }
         }
-
         stage('Install & Build') {
             steps {
                 sh 'npm install'
                 sh 'npm run build'
             }
         }
-
         stage('Push Build to GitHub') {
             steps {
                 withCredentials([usernamePassword(credentialsId: 'github-token', usernameVariable: 'GIT_USER', passwordVariable: 'GIT_PASS')]) {
