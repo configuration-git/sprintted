@@ -9,15 +9,15 @@ export interface Service {
 }
 
 export const services: Service[] = [
-  {
-    id: 1,
-    title: "Mailroom Management",
-    description: "Streamline your business mailroom with reliable, efficient, and hassle-free mailroom management services.",
-    content: [
-      "We manage the collection, sorting, processing, and distribution of business mail and documents, ensuring smooth and reliable operations.",
-      "Our mailroom management solutions help businesses organize their correspondence, maintain accuracy, and ensure prompt delivery. From handling incoming and outgoing mail to managing document flow, we focus on providing a seamless and well-organized process that saves valuable time, reduces manual effort, and improves overall productivity"
-    ]
-  },
+  // {
+  //   id: 1,
+  //   title: "Mailroom Management",
+  //   description: "Streamline your business mailroom with reliable, efficient, and hassle-free mailroom management services.",
+  //   content: [
+  //     "We manage the collection, sorting, processing, and distribution of business mail and documents, ensuring smooth and reliable operations.",
+  //     "Our mailroom management solutions help businesses organize their correspondence, maintain accuracy, and ensure prompt delivery. From handling incoming and outgoing mail to managing document flow, we focus on providing a seamless and well-organized process that saves valuable time, reduces manual effort, and improves overall productivity"
+  //   ]
+  // },
   {
     id: 2,
     title: "B/W prints for Residential",
@@ -51,6 +51,7 @@ export const services: Service[] = [
   {
     id: 5,
     title: "Subscription Based Printing",
+    image: "./assets/Service 5_Subscription-based printing.jpg",
     description: "Subscription-based printing solutions.",
     content: [
       "We offer flexible printing plans designed to meet the regular printing needs of walk-ins, businesses, offices, and institutions. Customers can choose suitable plans based on their printing volume and requirements, ensuring convenient access to reliable black-and-white printing services.",
@@ -68,15 +69,15 @@ export const services: Service[] = [
 
     ]
   },
-  {
-    id: 7,
-    title: "Stickers and labels",
-    description: "Custom stickers and label printing.",
-    content: [
-      "We provide customized sticker and label printing solutions for businesses, offices, and individual customers. From product labels to identification stickers, we ensure clear printing and quality finishes.",
-      "Our services offer flexible options to meet different requirements, with a focus on accuracy, durability, and timely delivery."
-    ]
-  },
+  // {
+  //   id: 7,
+  //   title: "Stickers and labels",
+  //   description: "Custom stickers and label printing.",
+  //   content: [
+  //     "We provide customized sticker and label printing solutions for businesses, offices, and individual customers. From product labels to identification stickers, we ensure clear printing and quality finishes.",
+  //     "Our services offer flexible options to meet different requirements, with a focus on accuracy, durability, and timely delivery."
+  //   ]
+  // },
   {
     id: 8,
     title: "Photocopy",
@@ -87,18 +88,19 @@ export const services: Service[] = [
       "Our services offer convenient and affordable copying solutions with quick turnaround times to meet everyday document needs."
     ]
   },
-  {
-    id: 9,
-    title: "Finishing work (folding and stapling)",
-    description: "Professional document finishing services.",
-    content: [
-      "We provide professional document finishing services, including folding and stapling, to give printed materials a neat and organized appearance. Our services are ideal for reports, booklets, brochures, and business documents.",
-      "With careful finishing and attention to detail, we save customers valuable time and effort while delivering ready-to-use documents that look professional and are easy to handle, share, and distribute."
-    ]
-  },
+  // {
+  //   id: 9,
+  //   title: "Finishing work (folding and stapling)",
+  //   description: "Professional document finishing services.",
+  //   content: [
+  //     "We provide professional document finishing services, including folding and stapling, to give printed materials a neat and organized appearance. Our services are ideal for reports, booklets, brochures, and business documents.",
+  //     "With careful finishing and attention to detail, we save customers valuable time and effort while delivering ready-to-use documents that look professional and are easy to handle, share, and distribute."
+  //   ]
+  // },
   {
     id: 10,
     title: "App based printing services",
+    image: "./assets/Service 10_App based printing.jpg",
     description: "Convenient app-based printing solutions.",
     content: [
       "We offer convenient app-based printing solutions that allow users to easily submit print jobs from their mobile devices or computers. Our app streamlines the printing process, making it simple to upload documents, select print options, and manage orders on the go.",

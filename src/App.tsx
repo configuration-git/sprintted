@@ -6,7 +6,8 @@ import './App.css';
 import { services } from './services';
 
 function App() {
-  const [showServices, setShowServices] = useState(false);
+ const carouselServices = services.filter((item) => ![11, 12, 13].includes(item.id));
+ const [showServices, setShowServices] = useState(false);
   const [slideIndex, setSlideIndex] = useState(0);
   const [selectedService, setSelectedService] = useState<number | null>(null);
   const [visibleCount, setVisibleCount] = useState<number>(() => {
@@ -20,7 +21,9 @@ function App() {
       const count =
         window.innerWidth <= 500 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
       setVisibleCount(count);
-      setSlideIndex((prev) => Math.min(prev, Math.max(0, services.length - count)));
+      // setSlideIndex((prev) => Math.min(prev, Math.max(0, services.length - count)));
+      setSlideIndex((prev) => Math.min(prev, Math.max(0, carouselServices.length - count)));
+
     };
 
     window.addEventListener('resize', handleResize);
@@ -226,31 +229,35 @@ function App() {
 
             {/* Services Carousel */}
             <section className="carousel-section">
-              <div className="carousel-controls">
-                <button
-                  type="button"
-                  onClick={() => setSlideIndex((prev) => Math.max(0, prev - 1))}
-                  disabled={slideIndex === 0}
-                  aria-label="Previous"
-                >
-                  &larr;
-                </button>
+              {/* Calculate the maximum valid slide index safely */}
+{(() => {
+  const maxIndex = Math.max(0, carouselServices.length - visibleCount);
 
-                  {/* Next Arrow Button */}
-  <button
-    type="button"
-    onClick={() =>
-      setSlideIndex((prev) =>
-        Math.min(services.length - visibleCount, prev + 1)
-      )
-    }
-    disabled={slideIndex >= services.length - visibleCount}
-    aria-label="Next"
-  >
-    &rarr;
-  </button>
+  return (
+    <div className="carousel-controls">
+      {/* Previous Arrow Button */}
+      <button
+        type="button"
+        onClick={() => setSlideIndex((prev) => Math.max(0, prev - 1))}
+        disabled={slideIndex <= 0}
+        aria-label="Previous"
+      >
+        &larr;
+      </button>
 
-              </div>
+      {/* Next Arrow Button */}
+      <button
+        type="button"
+        onClick={() => setSlideIndex((prev) => Math.min(maxIndex, prev + 1))}
+        disabled={slideIndex >= maxIndex}
+        aria-label="Next"
+      >
+        &rarr;
+      </button>
+    </div>
+  );
+})()}
+
 
               <div className="carousel-viewport">
                  {/* Carousel Track */}
@@ -261,7 +268,9 @@ function App() {
     }}
   >
 
-                  {services.map((item) => (
+                  {/* {services.map((item) => ( */}
+                  {carouselServices.map((item) => (
+
   <div key={item.id} className="service-card">
     <div className="service-thumb">
       {item.image && (
