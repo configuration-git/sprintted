@@ -18,57 +18,57 @@ export const services: Service[] = [
   //     "Our mailroom management solutions help businesses organize their correspondence, maintain accuracy, and ensure prompt delivery. From handling incoming and outgoing mail to managing document flow, we focus on providing a seamless and well-organized process that saves valuable time, reduces manual effort, and improves overall productivity"
   //   ]
   // },
-  // {
-  //   id: 2,
-  //   title: "B/W prints for Residential",
-  //   image: "./assets/Service 2_B&W.jpg",
-  //   description: "Black and white printing services.",
-  //   content: [
-  //     "We provide professional black-and-white printing solutions for businesses, corporate companies, and walk-ins. From everyday office documents to large-volume printing requirements, we ensure clear print quality, accuracy, and consistent results.",
-  //     "Our services are designed to handle bulk orders efficiently while maintaining affordable pricing and timely delivery. We focus on providing reliable printing support that meets business needs and improves overall workflow."
-  //   ]
-  // },
-  // {
-  //   id: 3,
-  //   title: "Document Scanning and Digitisation",
-  //   image: "./assets/Service 3_Document scanning and digitisationService.jpg",
-  //   description: "Document scanning and digitisation services.",
-  //   content: [
-  //     "We provide reliable document scanning and digitisation services to convert physical documents into digital formats. From office records and business files to large volumes of paperwork, we ensure clear scanning, accurate conversion, and easy access to digital documents.",
-  //     "Our services help businesses reduce physical storage needs, improve document management, and enhance accessibility. We focus on providing efficient scanning solutions that save time, reduce clutter, and support digital transformation initiatives."
-  //   ]
-  // },
-  // {
-  //   id: 4,
-  //   title: "Document shredding",
-  //   image: "./assets/Service 4_Document Shredding.jpg",
-  //   description: "Secure document shredding services.",
-  //   content: [
-  //     "We provide secure document shredding services to help businesses protect sensitive information. Our shredding solutions ensure that confidential documents are destroyed beyond recovery, safeguarding your data and ensuring compliance with privacy regulations.",
-  //     "Our services are designed to handle both one-time and recurring shredding needs, offering flexible options that fit your business requirements. We focus on providing reliable and efficient shredding solutions that give you peace of mind."
-  //   ]
-  // },
-  // {
-  //   id: 5,
-  //   title: "Subscription Based Printing",
-  //   image: "./assets/Service 5_Subscription-based printing.jpg",
-  //   description: "Subscription-based printing solutions.",
-  //   content: [
-  //     "We offer flexible printing plans designed to meet the regular printing needs of walk-ins, businesses, offices, and institutions. Customers can choose suitable plans based on their printing volume and requirements, ensuring convenient access to reliable black-and-white printing services.",
-  //     "Our subscription solutions help businesses manage printing expenses, simplify order processes, and maintain a consistent supply of printed documents. We focus on affordability, convenience, and timely service to support ongoing business operations."
-  //   ]
-  // },
-  // {
-  //   id: 6,
-  //   title: "Scanning and OCR conversion",
-  //   image: "./assets/6_Scanning and OCR conversion.jpg",
-  //   description: "Scanning and OCR conversion services.",
-  //   content: [
-  //     "We provide comprehensive scanning and OCR (Optical Character Recognition) conversion services to help businesses digitize their documents and improve accessibility. Our solutions ensure accurate text recognition and seamless integration with existing digital workflows.",
-  //     "We help individuals and businesses reduce paperwork, organize digital records, and save time through convenient and efficient document solutions."
+  {
+    id: 2,
+    title: "B/W prints for Residential",
+    image: "./assets/Service 2_B&W.jpg",
+    description: "Black and white printing services.",
+    content: [
+      "We provide professional black-and-white printing solutions for businesses, corporate companies, and walk-ins. From everyday office documents to large-volume printing requirements, we ensure clear print quality, accuracy, and consistent results.",
+      "Our services are designed to handle bulk orders efficiently while maintaining affordable pricing and timely delivery. We focus on providing reliable printing support that meets business needs and improves overall workflow."
+    ]
+  },
+  {
+    id: 3,
+    title: "Document Scanning and Digitisation",
+    image: "./assets/Service 3_Document scanning and digitisationService.jpg",
+    description: "Document scanning and digitisation services.",
+    content: [
+      "We provide reliable document scanning and digitisation services to convert physical documents into digital formats. From office records and business files to large volumes of paperwork, we ensure clear scanning, accurate conversion, and easy access to digital documents.",
+      "Our services help businesses reduce physical storage needs, improve document management, and enhance accessibility. We focus on providing efficient scanning solutions that save time, reduce clutter, and support digital transformation initiatives."
+    ]
+  },
+  {
+    id: 4,
+    title: "Document shredding",
+    image: "./assets/Service 4_Document Shredding.jpg",
+    description: "Secure document shredding services.",
+    content: [
+      "We provide secure document shredding services to help businesses protect sensitive information. Our shredding solutions ensure that confidential documents are destroyed beyond recovery, safeguarding your data and ensuring compliance with privacy regulations.",
+      "Our services are designed to handle both one-time and recurring shredding needs, offering flexible options that fit your business requirements. We focus on providing reliable and efficient shredding solutions that give you peace of mind."
+    ]
+  },
+  {
+    id: 5,
+    title: "Subscription Based Printing",
+    image: "./assets/Service 5_Subscription-based printing.jpg",
+    description: "Subscription-based printing solutions.",
+    content: [
+      "We offer flexible printing plans designed to meet the regular printing needs of walk-ins, businesses, offices, and institutions. Customers can choose suitable plans based on their printing volume and requirements, ensuring convenient access to reliable black-and-white printing services.",
+      "Our subscription solutions help businesses manage printing expenses, simplify order processes, and maintain a consistent supply of printed documents. We focus on affordability, convenience, and timely service to support ongoing business operations."
+    ]
+  },
+  {
+    id: 6,
+    title: "Scanning and OCR conversion",
+    image: "./assets/6_Scanning and OCR conversion.jpg",
+    description: "Scanning and OCR conversion services.",
+    content: [
+      "We provide comprehensive scanning and OCR (Optical Character Recognition) conversion services to help businesses digitize their documents and improve accessibility. Our solutions ensure accurate text recognition and seamless integration with existing digital workflows.",
+      "We help individuals and businesses reduce paperwork, organize digital records, and save time through convenient and efficient document solutions."
 
-  //   ]
-  // },
+    ]
+  },
   // {
   //   id: 7,
   //   title: "Stickers and labels",
