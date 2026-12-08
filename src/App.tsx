@@ -15,7 +15,6 @@ function App() {
     if (window.innerWidth <= 1024) return 2;
     return 3;
   });
-
   useEffect(() => {
     const handleResize = () => {
       const count =
