@@ -45,15 +45,7 @@ function App() {
     setSlideIndex(0);
   };
 
-  // Open Selected Service Details
-  // const handleReadMore = (
-  //   e: React.MouseEvent<HTMLAnchorElement>,
-  //   serviceId: number
-  // ) => {
-  //   e.preventDefault();
-  //   setSelectedService(serviceId);
-  //   window.scrollTo({ top: 0, behavior: 'smooth' });
-  // };
+ 
   const handleReadMore = (e: React.MouseEvent<HTMLAnchorElement>, serviceId: number) => {
     e.preventDefault();
     setShowServices(true);
@@ -61,13 +53,11 @@ function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Return to Services Page
   const handleBackToServices = () => {
     setSelectedService(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Find selected service
   const service = services.find((item) => item.id === selectedService);
 
   return (
@@ -161,7 +151,6 @@ function App() {
             </section>
           </>
                 ) : selectedService !== null && service ? (
-          /* INDIVIDUAL SERVICE DETAILS PAGE (Matches About Section Layout) */
           <>
         <section className={`hero-banner ${service.image ? 'hero-banner--has-image' : ''}`}>
   {service.image ? (
@@ -187,9 +176,7 @@ function App() {
               </div>
 
               <div className="about-content">
-                {/* {service.content.map((paragraph, index) => (
-                  <p key={index}>{paragraph}</p>
-                ))} */}
+            
 {service.content.map((paragraph, index) =>
   paragraph.trim().startsWith('.') ? (
     <ul key={index} className="bullet-list">
@@ -214,10 +201,7 @@ function App() {
             </section>
           </>
         ) : (
-
-          /* SERVICES PAGE */
           <>
-            {/* Hero Banner */}
             <section className="hero-banner">
               <span className="hero-tag">Mailroom Management</span>
               <h1 className="hero-title">Your Mailroom. Managed. Simplified.</h1>
@@ -226,10 +210,7 @@ function App() {
                 hassle-free mailroom management services.
               </p>
             </section>
-
-            {/* Services Carousel */}
             <section className="carousel-section">
-              {/* Calculate the maximum valid slide index safely */}
 {(() => {
   const maxIndex = Math.max(0, carouselServices.length - visibleCount);
 
