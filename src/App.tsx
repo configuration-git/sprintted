@@ -86,7 +86,6 @@ function App() {
           <a href="#contact">Contact</a>
         </nav>
       </header>
-
       <main
         key={
           !showServices
