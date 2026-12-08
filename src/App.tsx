@@ -4,7 +4,6 @@ import { useState, useEffect } from 'react';
 
 import './App.css';
 import { services } from './services';
-
 function App() {
  const carouselServices = services.filter((item) => ![11, 12, 13].includes(item.id));
  const [showServices, setShowServices] = useState(false);
